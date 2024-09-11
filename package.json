@@ -110,7 +110,7 @@
     "xo": "0.58.0"
   },
   "scripts": {
-    "build": "node scripts/build/package.js",
+    "build": "node init && node scripts/build/package.js",
     "clean": "node scripts/build/clean.js",
     "format": "npm run prettier -- --write && npm run xo:fix",
     "xo:fix": "xo --fix",
